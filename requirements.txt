@@ -1,0 +1,42 @@
+# ══════════════════════════════════════════════════════════
+#   J.A.R.V.I.S.  —  Python Dependencies
+# ══════════════════════════════════════════════════════════
+
+# ── Core AI ───────────────────────────────────────────────
+anthropic>=0.28.0          # Claude API (the Brain)
+
+# ── Speech Recognition & STT ──────────────────────────────
+SpeechRecognition>=3.10.0  # Wake-word listener + Google STT fallback
+openai-whisper>=20231117   # Local offline STT (accurate)
+pyaudio>=0.2.14            # Microphone capture (needs PortAudio system lib)
+
+# ── Text-to-Speech ────────────────────────────────────────
+elevenlabs>=1.9.0          # Tier-1: hyper-realistic cinematic voice (paid)
+edge-tts>=6.1.9            # Tier-2: free Microsoft neural TTS (online)
+pyttsx3>=2.90              # Tier-3: fully offline fallback
+
+# ── Audio Playback ────────────────────────────────────────
+pygame>=2.5.0              # Cross-platform audio player
+numpy>=1.24.0              # Audio array manipulation for Whisper
+
+# ── System Diagnostics ────────────────────────────────────
+psutil>=5.9.8              # CPU, RAM, battery, disk
+
+# ── Hardware ──────────────────────────────────────────────
+pyserial>=3.5              # Serial comms → Arduino / ESP32
+
+# ── Networking ────────────────────────────────────────────
+requests>=2.31.0           # Weather + web search HTTP calls
+aiohttp>=3.9.0             # Async HTTP (for future expansion)
+
+# ── Utilities ─────────────────────────────────────────────
+python-dotenv>=1.0.0       # .env file loader
+rich>=13.7.0               # Beautiful terminal output
+
+# ── Optional: Porcupine (best wake-word accuracy) ─────────
+# Uncomment + get free key at https://console.picovoice.ai/
+# pvporcupine>=3.0.0
+
+# ── Optional: GPU Whisper ─────────────────────────────────
+# Uncomment if you have a CUDA-capable NVIDIA GPU
+# torch>=2.0.0
